@@ -6,6 +6,66 @@
     return document.getElementById(id);
   }
 
+  function prefersReducedMotion() {
+    try {
+      return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function initTypewriters() {
+    const els = document.querySelectorAll(".sg-type");
+    if (!els || els.length === 0) return;
+
+    const reduce = prefersReducedMotion();
+
+    els.forEach((el) => {
+      let phrases = [];
+      try {
+        const raw = el.getAttribute("data-phrases") || "[]";
+        phrases = JSON.parse(raw);
+      } catch (_) {
+        phrases = [];
+      }
+
+      const period = Number(el.getAttribute("data-period") || "2200");
+      if (!Array.isArray(phrases) || phrases.length === 0) return;
+
+      if (reduce) {
+        el.textContent = phrases[0];
+        return;
+      }
+
+      let loopNum = 0;
+      let txt = "";
+      let isDeleting = false;
+
+      function tick() {
+        const i = loopNum % phrases.length;
+        const fullTxt = String(phrases[i] ?? "");
+
+        txt = isDeleting ? fullTxt.substring(0, txt.length - 1) : fullTxt.substring(0, txt.length + 1);
+        el.textContent = txt;
+
+        let delta = isDeleting ? 40 : 70;
+
+        if (!isDeleting && txt === fullTxt) {
+          delta = Math.max(300, period);
+          isDeleting = true;
+        } else if (isDeleting && txt === "") {
+          isDeleting = false;
+          loopNum++;
+          delta = 260;
+        }
+
+        window.setTimeout(tick, delta);
+      }
+
+      tick();
+    });
+  }
+
   const themeToggleBtn = $("theme-toggle");
   const themeToggleMobileBtn = $("theme-toggle-mobile");
   const mobileMenuBtn = $("mobile-menu-btn");
@@ -77,6 +137,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initThemeFromStorage();
+    initTypewriters();
 
     if (themeToggleBtn) themeToggleBtn.addEventListener("click", toggleTheme);
     if (themeToggleMobileBtn) themeToggleMobileBtn.addEventListener("click", toggleTheme);

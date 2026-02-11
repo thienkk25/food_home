@@ -64,8 +64,25 @@
                 <div class="flex items-center gap-3">
                     <div
                         class="relative w-10 h-10 rounded-2xl bg-white/70 dark:bg-slate-900/50 border border-neonPink/25 dark:border-neonPink/20 flex items-center justify-center shadow-neon">
-                        <span
-                            class="material-symbols-outlined text-[30px] text-neonPink leading-none">local_pizza</span>
+                        <svg class="sg-logo w-7 h-7 text-neonPink" viewBox="0 0 64 64" aria-hidden="true"
+                            focusable="false">
+                            <defs>
+                                <linearGradient id="sgLogoGrad" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0" stop-color="currentColor" stop-opacity="1" />
+                                    <stop offset="1" stop-color="#00d3a7" stop-opacity="0.95" />
+                                </linearGradient>
+                            </defs>
+                            <!-- slice -->
+                            <path d="M10 15 C23 10, 41 10, 54 15 L34 58 C33 60, 31 60, 30 58 Z"
+                                fill="url(#sgLogoGrad)" />
+                            <!-- crust -->
+                            <path d="M10 15 C23 10, 41 10, 54 15" fill="none" stroke="currentColor" stroke-width="6"
+                                stroke-linecap="round" opacity="0.9" />
+                            <!-- toppings -->
+                            <circle cx="26" cy="26" r="3.2" fill="#0b1020" opacity="0.25" />
+                            <circle cx="38" cy="30" r="3.2" fill="#0b1020" opacity="0.22" />
+                            <circle cx="31" cy="40" r="3.2" fill="#0b1020" opacity="0.20" />
+                        </svg>
                     </div>
                     <span class="text-2xl font-extrabold tracking-tight text-ink dark:text-white font-sans">
                         Pizza <span class="text-neonPink sg-neon-text">Home</span>
@@ -144,12 +161,17 @@
                         lẹ</span>
                 </div>
                 <h1 class="font-display text-6xl lg:text-8xl mb-6 leading-none tracking-wide sg-neon-text">
-                    Ăn ngon <br />
-                    kiểu <span class="text-neonPink">Sài Gòn</span>.
+                    <span class="sg-wave-word">Ăn</span>
+                    <span class="sg-wave-word">ngon</span> <br />
+                    <span class="sg-wave-word">kiểu</span>
+                    <span class="sg-wave-word text-neonPink">Sài</span>
+                    <span class="sg-wave-word text-neonPink">Gòn.</span>
                 </h1>
 
                 <p class="text-lg text-slate-700/80 dark:text-slate-300 mb-8 max-w-xl">
-                    Đồ ăn vặt, pizza, trà sữa — gom hết vô một chỗ. Bạn chọn món, tụi mình chạy giao tới cửa.
+                    Đồ ăn vặt, pizza, trà sữa — <span class="sg-type"
+                        data-phrases='["ship siêu nhanh.","deal nóng mỗi ngày.","chuẩn vị Sài Gòn.","ngon là ghiền."]'
+                        data-period="2200" aria-live="polite"></span>
                 </p>
                 <div class="relative max-w-md mx-auto lg:mx-0 mb-8">
                     <span
@@ -206,7 +228,12 @@
                         <span class="material-symbols-outlined text-[16px] text-neonPink">campaign</span>
                         Kèo ngon
                     </span>
-                    <h2 class="text-4xl lg:text-5xl font-display font-bold mt-4 sg-neon-text">Phổ biến trong tuần</h2>
+                    <h2 class="text-4xl lg:text-5xl font-display font-bold mt-4 sg-neon-text">
+                        <span class="sg-wave-word">Phổ</span>
+                        <span class="sg-wave-word">biến</span>
+                        <span class="sg-wave-word">trong</span>
+                        <span class="sg-wave-word">tuần</span>
+                    </h2>
                 </div>
                 <button class="text-neonTeal font-extrabold flex items-center gap-1 hover:gap-2 transition-all">
                     Xem hết <span class="material-symbols-outlined text-sm">arrow_forward</span>
@@ -239,9 +266,7 @@
                         <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Bánh tráng trộn chuẩn vị
                             Việt với trứng cút, xoài xanh, bò khô cay nhẹ và các loại topping đậm đà.</p>
                         <div class="flex items-center justify-between">
-                            <span
-                                class="text-lg font-extrabold text-ink dark:text-slate-100 bg-saigonYellow/70 dark:bg-saigonYellow/15 border border-ink/10 dark:border-saigonYellow/25 px-3 py-2 rounded-2xl sg-sticker">50,000
-                                VNĐ</span>
+
                             <button
                                 class="bg-ink text-white dark:bg-white dark:text-ink p-2.5 rounded-2xl hover:bg-neonPink hover:text-white transition-colors ring-focus shadow-soft">
                                 <span class="material-symbols-outlined">shopping_cart</span>
@@ -276,9 +301,7 @@
                             cuốn
                             tươi, trứng lòng đào, đồ ăn kèm và nước chấm đặc trưng.</p>
                         <div class="flex items-center justify-between">
-                            <span
-                                class="text-lg font-extrabold text-ink dark:text-slate-100 bg-saigonYellow/70 dark:bg-saigonYellow/15 border border-ink/10 dark:border-saigonYellow/25 px-3 py-2 rounded-2xl sg-sticker">50,000
-                                VNĐ</span>
+
                             <button
                                 class="bg-ink text-white dark:bg-white dark:text-ink p-2.5 rounded-2xl hover:bg-neonPink hover:text-white transition-colors ring-focus shadow-soft">
                                 <span class="material-symbols-outlined">shopping_cart</span>
@@ -312,9 +335,7 @@
                         <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Pizza hải sản với tôm,
                             thanh cua, nấm và bắp ngọt trên nền đế giòn phủ phô mai béo ngậy.</p>
                         <div class="flex items-center justify-between">
-                            <span
-                                class="text-lg font-extrabold text-ink dark:text-slate-100 bg-saigonYellow/70 dark:bg-saigonYellow/15 border border-ink/10 dark:border-saigonYellow/25 px-3 py-2 rounded-2xl sg-sticker">50,000
-                                VNĐ</span>
+
                             <button
                                 class="bg-ink text-white dark:bg-white dark:text-ink p-2.5 rounded-2xl hover:bg-neonPink hover:text-white transition-colors ring-focus shadow-soft">
                                 <span class="material-symbols-outlined">shopping_cart</span>
@@ -334,9 +355,15 @@
                     <span
                         class="bg-neonTeal text-ink text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-widest shadow-neon">Món
                         mới</span>
-                    <h2 class="text-4xl lg:text-5xl font-display font-bold mt-6 mb-8 leading-tight">
-                        Giải khát kiểu <span class="text-neonPink">Sài Gòn</span> với <span class="text-neonTeal">trà
-                            sữa</span>.
+                    <h2 class="text-4xl lg:text-5xl font-display font-bold mt-6 mb-8 leading-tight sg-neon-text">
+                        <span class="sg-wave-word">Giải</span>
+                        <span class="sg-wave-word">khát</span>
+                        <span class="sg-wave-word">kiểu</span>
+                        <span class="sg-wave-word text-neonPink">Sài</span>
+                        <span class="sg-wave-word text-neonPink">Gòn</span>
+                        <span class="sg-wave-word">với</span>
+                        <span class="sg-wave-word text-neonTeal">trà</span>
+                        <span class="sg-wave-word text-neonTeal">sữa.</span>
                     </h2>
                     <p class="text-lg text-slate-700/80 dark:text-slate-300 mb-10">
                         Hãy thử món trà sữa đang thịnh hành của chúng tôi với thạch sương sáo thủ công. Kết cấu kem béo
@@ -377,8 +404,22 @@
                 <div class="col-span-1 lg:col-span-1">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="flex flex-col items-center justify-center relative w-8 h-8">
-                            <span
-                                class="material-symbols-outlined text-[32px] text-primary leading-none">local_pizza</span>
+                            <svg class="sg-logo w-8 h-8 text-primary" viewBox="0 0 64 64" aria-hidden="true"
+                                focusable="false">
+                                <defs>
+                                    <linearGradient id="sgLogoGradFooter" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0" stop-color="currentColor" stop-opacity="1" />
+                                        <stop offset="1" stop-color="#ff2d95" stop-opacity="0.95" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M10 15 C23 10, 41 10, 54 15 L34 58 C33 60, 31 60, 30 58 Z"
+                                    fill="url(#sgLogoGradFooter)" />
+                                <path d="M10 15 C23 10, 41 10, 54 15" fill="none" stroke="currentColor" stroke-width="6"
+                                    stroke-linecap="round" opacity="0.9" />
+                                <circle cx="26" cy="26" r="3.2" fill="#0b1020" opacity="0.25" />
+                                <circle cx="38" cy="30" r="3.2" fill="#0b1020" opacity="0.22" />
+                                <circle cx="31" cy="40" r="3.2" fill="#0b1020" opacity="0.20" />
+                            </svg>
                             <div class="border-b-2 border-primary rounded-b-full w-4 h-1 absolute bottom-[2px]">
                             </div>
                         </div>

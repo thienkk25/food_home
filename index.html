@@ -8,6 +8,9 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
         rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700;800&family=Bangers&display=swap"
+        rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
         rel="stylesheet" />
 
@@ -18,21 +21,26 @@
             theme: {
                 extend: {
                     colors: {
-                        primary: "#f97316",
-                        charcoal: "#334155",
-                        "background-light": "#ffffff",
-                        "background-dark": "#0f172a",
+                        primary: "#ff3d00", /* đỏ-cam Sài Gòn */
+                        neonPink: "#ff2d95",
+                        neonTeal: "#00d3a7",
+                        saigonYellow: "#ffd166",
+                        ink: "#0b1020",
+                        charcoal: "#1f2937",
+                        "background-light": "#fff7ed",
+                        "background-dark": "#070a12",
                     },
                     fontFamily: {
-                        display: ["Playfair Display", "serif"],
-                        sans: ["Outfit", "sans-serif"],
+                        display: ["Bangers", "Be Vietnam Pro", "system-ui", "sans-serif"],
+                        sans: ["Be Vietnam Pro", "Outfit", "system-ui", "sans-serif"],
                     },
                     borderRadius: {
                         DEFAULT: "12px",
                     },
                     boxShadow: {
-                        soft: "0 12px 30px -18px rgba(2, 6, 23, 0.35)",
-                        glow: "0 18px 50px -22px rgba(249, 115, 22, 0.55)",
+                        soft: "0 16px 40px -22px rgba(11, 16, 32, 0.45)",
+                        glow: "0 18px 60px -26px rgba(255, 45, 149, 0.55)",
+                        neon: "0 0 0 1px rgba(255, 45, 149, 0.22), 0 10px 35px -22px rgba(0, 211, 167, 0.45)",
                     },
                 },
             },
@@ -42,29 +50,33 @@
 </head>
 
 <body
-    class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-sans transition-colors duration-300">
+    class="bg-background-light dark:bg-background-dark text-ink dark:text-slate-100 font-sans transition-colors duration-300">
+
+    <!-- Saigon vibe background -->
+    <div class="fixed inset-0 -z-50 sg-page-bg" aria-hidden="true"></div>
 
     <!-- NAVBAR -->
-    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-slate-100/70 dark:border-slate-800/70 transition-shadow"
+    <nav class="fixed top-0 w-full z-50 glass-nav border-b border-slate-200/60 dark:border-slate-800/70 transition-shadow"
         id="site-nav">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
 
                 <div class="flex items-center gap-3">
                     <div
-                        class="relative w-10 h-10 rounded-2xl bg-primary/10 dark:bg-primary/15 border border-primary/20 flex items-center justify-center shadow-soft">
-                        <span class="material-symbols-outlined text-[30px] text-primary leading-none">local_pizza</span>
+                        class="relative w-10 h-10 rounded-2xl bg-white/70 dark:bg-slate-900/50 border border-neonPink/25 dark:border-neonPink/20 flex items-center justify-center shadow-neon">
+                        <span
+                            class="material-symbols-outlined text-[30px] text-neonPink leading-none">local_pizza</span>
                     </div>
-                    <span class="text-2xl font-bold tracking-tight text-charcoal dark:text-white font-sans">
-                        Pizza <span class="text-primary">Home</span>
+                    <span class="text-2xl font-extrabold tracking-tight text-ink dark:text-white font-sans">
+                        Pizza <span class="text-neonPink sg-neon-text">Home</span>
                     </span>
                 </div>
 
                 <div class="hidden md:flex items-center space-x-10 font-semibold">
-                    <a class="hover:text-primary" href="#">Trang chủ</a>
-                    <a class="hover:text-primary" href="#popular">Phổ biến</a>
-                    <a class="hover:text-primary" href="#drinks">Đồ uống</a>
-                    <a class="hover:text-primary" href="#">Khuyến mãi</a>
+                    <a class="hover:text-neonPink transition-colors" href="#">Trang chủ</a>
+                    <a class="hover:text-neonPink transition-colors" href="#popular">Phổ biến</a>
+                    <a class="hover:text-neonPink transition-colors" href="#drinks">Đồ uống</a>
+                    <a class="hover:text-neonPink transition-colors" href="#">Khuyến mãi</a>
 
                     <div class="h-6 w-px bg-slate-200 dark:bg-slate-700 mx-2"></div>
 
@@ -75,8 +87,8 @@
                     </button>
 
                     <button
-                        class="bg-primary text-white px-7 py-2.5 rounded-full font-bold shadow-soft hover:shadow-glow hover:-translate-y-0.5 active:translate-y-0 transition-all ring-focus">
-                        Đặt món ngay
+                        class="bg-neonPink text-white px-7 py-2.5 rounded-full font-extrabold shadow-neon hover:-translate-y-0.5 active:translate-y-0 transition-all ring-focus">
+                        Đặt món liền
                     </button>
                 </div>
 
@@ -126,42 +138,41 @@
 
             <div class="lg:w-1/2 text-center lg:text-left">
                 <div
-                    class="inline-flex items-center gap-2 rounded-full border border-slate-200/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-900/50 backdrop-blur px-4 py-2 mb-6 shadow-soft">
-                    <span class="material-symbols-outlined text-primary text-lg">delivery_dining</span>
-                    <span class="text-sm font-semibold text-slate-700 dark:text-slate-200">Giao nhanh • Nóng hổi • Chuẩn
-                        vị</span>
+                    class="inline-flex items-center gap-2 rounded-full border border-neonTeal/25 dark:border-neonTeal/20 bg-white/70 dark:bg-slate-900/50 backdrop-blur px-4 py-2 mb-6 sg-sticker">
+                    <span class="material-symbols-outlined text-neonTeal text-lg">local_taxi</span>
+                    <span class="text-sm font-bold text-ink/80 dark:text-slate-200">Sài Gòn style • nóng hổi • giao
+                        lẹ</span>
                 </div>
-                <h1 class="font-display text-5xl lg:text-7xl mb-6 leading-tight">
-                    Thoả Mãn <br />
-                    <span class="text-primary italic">Cơn Thèm</span> Ngay Lập Tức.
+                <h1 class="font-display text-6xl lg:text-8xl mb-6 leading-none tracking-wide sg-neon-text">
+                    Ăn ngon <br />
+                    kiểu <span class="text-neonPink">Sài Gòn</span>.
                 </h1>
 
-                <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-xl">
-                    Khám phá thế giới ẩm thực từ pizza hải sản cao cấp đến các món ăn đường phố truyền thống, giao tận
-                    cửa nhà bạn.
+                <p class="text-lg text-slate-700/80 dark:text-slate-300 mb-8 max-w-xl">
+                    Đồ ăn vặt, pizza, trà sữa — gom hết vô một chỗ. Bạn chọn món, tụi mình chạy giao tới cửa.
                 </p>
                 <div class="relative max-w-md mx-auto lg:mx-0 mb-8">
                     <span
                         class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">search</span>
                     <input
-                        class="w-full pl-12 pr-24 py-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 bg-white/80 dark:bg-slate-900/60 backdrop-blur ring-focus"
+                        class="w-full pl-12 pr-24 py-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 bg-white/85 dark:bg-slate-900/60 backdrop-blur ring-focus shadow-soft"
                         placeholder="Tìm món ăn, ẩm thực..." />
                     <button
-                        class="absolute right-2 top-1/2 -translate-y-1/2 bg-primary text-white px-4 py-2 rounded-xl text-sm font-semibold shadow-soft hover:shadow-glow transition-all ring-focus">
-                        Tìm
+                        class="absolute right-2 top-1/2 -translate-y-1/2 bg-neonTeal text-ink px-4 py-2 rounded-xl text-sm font-extrabold shadow-neon transition-all ring-focus">
+                        Tìm lẹ
                     </button>
                 </div>
                 <div class="flex flex-wrap justify-center lg:justify-start gap-2 text-sm">
                     <button
-                        class="px-4 py-2 rounded-full bg-white/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 hover:border-primary/50 hover:text-primary transition-colors ring-focus">Pizza</button>
+                        class="px-4 py-2 rounded-full bg-white/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 hover:border-neonPink/40 hover:text-neonPink transition-colors ring-focus">Pizza</button>
                     <button
-                        class="px-4 py-2 rounded-full bg-white/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 hover:border-primary/50 hover:text-primary transition-colors ring-focus">Đồ
+                        class="px-4 py-2 rounded-full bg-white/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 hover:border-neonPink/40 hover:text-neonPink transition-colors ring-focus">Đồ
                         ăn vặt</button>
                     <button
-                        class="px-4 py-2 rounded-full bg-white/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 hover:border-primary/50 hover:text-primary transition-colors ring-focus">Trà
+                        class="px-4 py-2 rounded-full bg-white/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 hover:border-neonPink/40 hover:text-neonPink transition-colors ring-focus">Trà
                         sữa</button>
                     <button
-                        class="px-4 py-2 rounded-full bg-white/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 hover:border-primary/50 hover:text-primary transition-colors ring-focus">Món
+                        class="px-4 py-2 rounded-full bg-white/70 dark:bg-slate-900/50 border border-slate-200/70 dark:border-slate-700/70 hover:border-neonPink/40 hover:text-neonPink transition-colors ring-focus">Món
                         mới</button>
                 </div>
 
@@ -169,50 +180,56 @@
             <div class="lg:w-1/2 mt-12 lg:mt-0 relative">
                 <div class="relative z-10 animate-float-slow">
                     <img alt="Signature Seafood Pizza"
-                        class="rounded-[40px] shadow-2xl border-8 border-white/90 dark:border-slate-800/90 transform rotate-2 hover:rotate-0 transition-transform duration-500"
+                        class="rounded-[40px] shadow-2xl border-8 border-white/90 dark:border-slate-800/90 transform -rotate-2 hover:rotate-0 transition-transform duration-500"
                         src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793879/food/z7524152580274_56db9efb7cdf87c494b463d94001240c_jozmgu.jpg" />
                     <div
-                        class="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 flex items-center gap-3">
-                        <div class="bg-primary/10 p-2 rounded-lg">
-                            <span class="material-symbols-outlined text-primary">local_fire_department</span>
+                        class="absolute -bottom-6 -left-6 bg-white/85 dark:bg-slate-900/70 p-4 rounded-2xl border border-neonPink/20 dark:border-neonPink/15 flex items-center gap-3 shadow-neon sg-sticker backdrop-blur">
+                        <div class="bg-neonPink/10 p-2 rounded-lg">
+                            <span class="material-symbols-outlined text-neonPink">local_fire_department</span>
                         </div>
                         <div>
-                            <p class="font-bold">Nóng & Ngon</p>
-                            <p class="text-xs text-slate-500">Giao hàng nhanh</p>
+                            <p class="font-extrabold">Nóng & Ngon</p>
+                            <p class="text-xs text-slate-600 dark:text-slate-300">Ship tới liền</p>
                         </div>
                     </div>
                 </div>
-                <div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/20 rounded-full blur-3xl -z-0"></div>
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-neonTeal/20 rounded-full blur-3xl -z-0"></div>
             </div>
         </div>
     </section>
-    <section class="py-16 bg-slate-50 dark:bg-slate-900/50" id="popular">
+    <section class="py-16 bg-white/40 dark:bg-slate-900/30" id="popular">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-end mb-12">
                 <div>
-                    <span class="text-primary font-bold tracking-widest uppercase text-sm">Khuyến nghị</span>
-                    <h2 class="text-4xl font-display font-bold mt-2">Phổ biến trong tuần này</h2>
+                    <span
+                        class="inline-flex items-center gap-2 text-ink dark:text-slate-100 font-extrabold tracking-widest uppercase text-xs bg-saigonYellow/80 dark:bg-saigonYellow/20 border border-ink/10 dark:border-saigonYellow/20 px-3 py-1 rounded-full sg-sticker">
+                        <span class="material-symbols-outlined text-[16px] text-neonPink">campaign</span>
+                        Kèo ngon
+                    </span>
+                    <h2 class="text-4xl lg:text-5xl font-display font-bold mt-4 sg-neon-text">Phổ biến trong tuần</h2>
                 </div>
-                <button class="text-primary font-semibold flex items-center gap-1 hover:gap-2 transition-all">
-                    Xem tất cả <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                <button class="text-neonTeal font-extrabold flex items-center gap-1 hover:gap-2 transition-all">
+                    Xem hết <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </button>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div
-                    class="group bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700 hover:-translate-y-1">
+                    class="group bg-white/75 dark:bg-slate-900/55 rounded-3xl overflow-hidden shadow-soft hover:shadow-neon transition-all border border-ink/10 dark:border-slate-700/60 hover:-translate-y-1 backdrop-blur">
                     <div
-                        class="relative h-64 overflow-hidden bg-gradient-to-br from-slate-50 to-white dark:from-slate-900 dark:to-slate-800">
+                        class="relative h-64 overflow-hidden bg-gradient-to-br from-white to-saigonYellow/20 dark:from-slate-900 dark:to-ink">
                         <img alt="Vietnamese Rice Paper Salad"
                             class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
                             src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793881/food/z7524152564965_ad8200567a28ab4f697cead1169092fd_agzpo8.jpg" />
                         <div
-                            class="absolute top-4 right-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur p-2 rounded-full shadow">
-                            <span class="material-symbols-outlined text-red-500">favorite</span>
+                            class="absolute top-4 right-4 bg-white/85 dark:bg-slate-900/70 backdrop-blur p-2 rounded-full shadow-soft border border-neonPink/20">
+                            <span class="material-symbols-outlined text-neonPink">favorite</span>
                         </div>
                     </div>
                     <div class="p-6">
                         <div class="flex justify-between items-center mb-2">
-                            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Đồ ăn</span>
+                            <span
+                                class="text-xs font-extrabold text-ink dark:text-slate-100 px-2.5 py-1 bg-neonTeal/25 rounded-md border border-neonTeal/25">Đồ
+                                ăn</span>
                             <div class="flex items-center text-yellow-500">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="text-sm font-bold text-slate-700 dark:text-slate-300 ml-1">4.8</span>
@@ -222,29 +239,33 @@
                         <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Bánh tráng trộn chuẩn vị
                             Việt với trứng cút, xoài xanh, bò khô cay nhẹ và các loại topping đậm đà.</p>
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl font-bold text-primary">50,000 VNĐ</span>
+                            <span
+                                class="text-lg font-extrabold text-ink dark:text-slate-100 bg-saigonYellow/70 dark:bg-saigonYellow/15 border border-ink/10 dark:border-saigonYellow/25 px-3 py-2 rounded-2xl sg-sticker">50,000
+                                VNĐ</span>
                             <button
-                                class="bg-slate-100 dark:bg-slate-700 p-2 rounded-xl hover:bg-primary hover:text-white transition-colors ring-focus">
+                                class="bg-ink text-white dark:bg-white dark:text-ink p-2.5 rounded-2xl hover:bg-neonPink hover:text-white transition-colors ring-focus shadow-soft">
                                 <span class="material-symbols-outlined">shopping_cart</span>
                             </button>
                         </div>
                     </div>
                 </div>
                 <div
-                    class="group bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700 hover:-translate-y-1">
+                    class="group bg-white/75 dark:bg-slate-900/55 rounded-3xl overflow-hidden shadow-soft hover:shadow-neon transition-all border border-ink/10 dark:border-slate-700/60 hover:-translate-y-1 backdrop-blur">
                     <div
-                        class="relative h-64 overflow-hidden bg-gradient-to-br from-slate-50 to-white dark:from-slate-900 dark:to-slate-800">
+                        class="relative h-64 overflow-hidden bg-gradient-to-br from-white to-neonPink/15 dark:from-slate-900 dark:to-ink">
                         <img alt="Signature Bento Box"
                             class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
                             src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793883/food/z7524152583809_13aab5ef0a87e742a51b9d08c5b92c76_cemdb5.jpg" />
                         <div
-                            class="absolute top-4 right-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur p-2 rounded-full shadow">
-                            <span class="material-symbols-outlined text-red-500">favorite</span>
+                            class="absolute top-4 right-4 bg-white/85 dark:bg-slate-900/70 backdrop-blur p-2 rounded-full shadow-soft border border-neonPink/20">
+                            <span class="material-symbols-outlined text-neonPink">favorite</span>
                         </div>
                     </div>
                     <div class="p-6">
                         <div class="flex justify-between items-center mb-2">
-                            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Đồ ăn</span>
+                            <span
+                                class="text-xs font-extrabold text-ink dark:text-slate-100 px-2.5 py-1 bg-neonTeal/25 rounded-md border border-neonTeal/25">Đồ
+                                ăn</span>
                             <div class="flex items-center text-yellow-500">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="text-sm font-bold text-slate-700 dark:text-slate-300 ml-1">4.9</span>
@@ -255,29 +276,33 @@
                             cuốn
                             tươi, trứng lòng đào, đồ ăn kèm và nước chấm đặc trưng.</p>
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl font-bold text-primary">50,000 VNĐ</span>
+                            <span
+                                class="text-lg font-extrabold text-ink dark:text-slate-100 bg-saigonYellow/70 dark:bg-saigonYellow/15 border border-ink/10 dark:border-saigonYellow/25 px-3 py-2 rounded-2xl sg-sticker">50,000
+                                VNĐ</span>
                             <button
-                                class="bg-slate-100 dark:bg-slate-700 p-2 rounded-xl hover:bg-primary hover:text-white transition-colors ring-focus">
+                                class="bg-ink text-white dark:bg-white dark:text-ink p-2.5 rounded-2xl hover:bg-neonPink hover:text-white transition-colors ring-focus shadow-soft">
                                 <span class="material-symbols-outlined">shopping_cart</span>
                             </button>
                         </div>
                     </div>
                 </div>
                 <div
-                    class="group bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700 hover:-translate-y-1">
+                    class="group bg-white/75 dark:bg-slate-900/55 rounded-3xl overflow-hidden shadow-soft hover:shadow-neon transition-all border border-ink/10 dark:border-slate-700/60 hover:-translate-y-1 backdrop-blur">
                     <div
-                        class="relative h-64 overflow-hidden bg-gradient-to-br from-slate-50 to-white dark:from-slate-900 dark:to-slate-800">
+                        class="relative h-64 overflow-hidden bg-gradient-to-br from-white to-neonTeal/15 dark:from-slate-900 dark:to-ink">
                         <img alt="Seafood Pizza"
                             class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
                             src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793879/food/z7524152580274_56db9efb7cdf87c494b463d94001240c_jozmgu.jpg" />
                         <div
-                            class="absolute top-4 right-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur p-2 rounded-full shadow">
-                            <span class="material-symbols-outlined text-red-500">favorite</span>
+                            class="absolute top-4 right-4 bg-white/85 dark:bg-slate-900/70 backdrop-blur p-2 rounded-full shadow-soft border border-neonPink/20">
+                            <span class="material-symbols-outlined text-neonPink">favorite</span>
                         </div>
                     </div>
                     <div class="p-6">
                         <div class="flex justify-between items-center mb-2">
-                            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Đồ ăn</span>
+                            <span
+                                class="text-xs font-extrabold text-ink dark:text-slate-100 px-2.5 py-1 bg-neonTeal/25 rounded-md border border-neonTeal/25">Đồ
+                                ăn</span>
                             <div class="flex items-center text-yellow-500">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="text-sm font-bold text-slate-700 dark:text-slate-300 ml-1">5.0</span>
@@ -287,9 +312,11 @@
                         <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Pizza hải sản với tôm,
                             thanh cua, nấm và bắp ngọt trên nền đế giòn phủ phô mai béo ngậy.</p>
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl font-bold text-primary">50,000 VNĐ</span>
+                            <span
+                                class="text-lg font-extrabold text-ink dark:text-slate-100 bg-saigonYellow/70 dark:bg-saigonYellow/15 border border-ink/10 dark:border-saigonYellow/25 px-3 py-2 rounded-2xl sg-sticker">50,000
+                                VNĐ</span>
                             <button
-                                class="bg-slate-100 dark:bg-slate-700 p-2 rounded-xl hover:bg-primary hover:text-white transition-colors ring-focus">
+                                class="bg-ink text-white dark:bg-white dark:text-ink p-2.5 rounded-2xl hover:bg-neonPink hover:text-white transition-colors ring-focus shadow-soft">
                                 <span class="material-symbols-outlined">shopping_cart</span>
                             </button>
                         </div>
@@ -301,37 +328,41 @@
     <section class="py-20" id="drinks">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div
-                class="bg-primary/5 dark:bg-primary/10 rounded-[3rem] p-8 lg:p-16 flex flex-col lg:flex-row items-center gap-12 overflow-hidden relative">
+                class="rounded-[3rem] p-8 lg:p-16 flex flex-col lg:flex-row items-center gap-12 overflow-hidden relative border border-ink/10 dark:border-slate-700/60 bg-white/70 dark:bg-slate-900/55 backdrop-blur shadow-soft">
+                <div class="absolute inset-0 hero-aurora opacity-60 -z-10"></div>
                 <div class="lg:w-1/2 relative z-10">
                     <span
-                        class="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">Món
+                        class="bg-neonTeal text-ink text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-widest shadow-neon">Món
                         mới</span>
                     <h2 class="text-4xl lg:text-5xl font-display font-bold mt-6 mb-8 leading-tight">
-                        Giải khát với các loại <span class="text-primary italic">trà sữa!</span>
+                        Giải khát kiểu <span class="text-neonPink">Sài Gòn</span> với <span class="text-neonTeal">trà
+                            sữa</span>.
                     </h2>
-                    <p class="text-lg text-slate-600 dark:text-slate-400 mb-10">
+                    <p class="text-lg text-slate-700/80 dark:text-slate-300 mb-10">
                         Hãy thử món trà sữa đang thịnh hành của chúng tôi với thạch sương sáo thủ công. Kết cấu kem béo
                         ngậy cân bằng hoàn hảo với
                         hương vị thảo mộc mát lạnh.
                     </p>
                     <div class="flex flex-wrap gap-4">
-                        <div class="flex items-center gap-2 bg-white dark:bg-slate-800 px-4 py-2 rounded-2xl shadow-sm">
-                            <span class="material-symbols-outlined text-primary">eco</span>
+                        <div
+                            class="flex items-center gap-2 bg-white/85 dark:bg-slate-900/70 px-4 py-2 rounded-2xl shadow-soft border border-ink/10 dark:border-slate-700/60">
+                            <span class="material-symbols-outlined text-neonTeal">eco</span>
                             <span class="text-sm font-medium">100% Trà hữu cơ</span>
                         </div>
-                        <div class="flex items-center gap-2 bg-white dark:bg-slate-800 px-4 py-2 rounded-2xl shadow-sm">
-                            <span class="material-symbols-outlined text-primary">ac_unit</span>
+                        <div
+                            class="flex items-center gap-2 bg-white/85 dark:bg-slate-900/70 px-4 py-2 rounded-2xl shadow-soft border border-ink/10 dark:border-slate-700/60">
+                            <span class="material-symbols-outlined text-neonTeal">ac_unit</span>
                             <span class="text-sm font-medium">Được ướp lạnh hoàn hảo</span>
                         </div>
                     </div>
                     <button
-                        class="mt-12 bg-primary text-white px-10 py-4 rounded-full font-bold shadow-lg hover:shadow-primary/40 transition-all hover:-translate-y-1">
-                        Khám phá thực đơn đồ uống
+                        class="mt-12 bg-neonPink text-white px-10 py-4 rounded-full font-extrabold shadow-neon transition-all hover:-translate-y-1 ring-focus">
+                        Xem menu đồ uống
                     </button>
                 </div>
                 <div class="lg:w-1/2 relative group">
                     <div
-                        class="absolute inset-0 bg-primary/20 rounded-full blur-3xl group-hover:bg-primary/30 transition-colors">
+                        class="absolute inset-0 bg-neonPink/20 rounded-full blur-3xl group-hover:bg-neonTeal/20 transition-colors">
                     </div>
                     <img alt="Creamy Milk Tea with Grass Jelly"
                         class="relative z-10 w-full max-w-sm mx-auto drop-shadow-2xl animate-float"
@@ -346,12 +377,13 @@
                 <div class="col-span-1 lg:col-span-1">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="flex flex-col items-center justify-center relative w-8 h-8">
-                            <span class="material-symbols-outlined text-[32px] text-primary leading-none">cooking</span>
+                            <span
+                                class="material-symbols-outlined text-[32px] text-primary leading-none">local_pizza</span>
                             <div class="border-b-2 border-primary rounded-b-full w-4 h-1 absolute bottom-[2px]">
                             </div>
                         </div>
                         <span class="text-xl font-bold text-charcoal dark:text-white font-sans">
-                            Foodie <span class="text-primary">Delight</span>
+                            Pizza <span class="text-primary">Home</span>
                         </span>
                     </div>
                     <p class="text-slate-500 dark:text-slate-400 mb-6">
@@ -371,16 +403,6 @@
                             <span class="material-symbols-outlined text-xl">alternate_email</span>
                         </a>
                     </div>
-                </div>
-
-                <div>
-                    <h4 class="font-bold text-lg mb-6">Công ty</h4>
-                    <ul class="space-y-4 text-slate-500 dark:text-slate-400">
-                        <li><a class="hover:text-primary transition-colors" href="#">Về chúng tôi</a></li>
-                        <li><a class="hover:text-primary transition-colors" href="#">Tuyển dụng</a></li>
-                        <li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
-                        <li><a class="hover:text-primary transition-colors" href="#">Báo chí</a></li>
-                    </ul>
                 </div>
 
                 <div>

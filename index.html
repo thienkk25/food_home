@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html class="scroll-smooth" lang="en">
+<html class="scroll-smooth" lang="vi">
 
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Foodie Delight | Gourmet Delivery At Your Doorstep</title>
+    <title>Pizza | Giao Món Ngon Tận Nơi</title>
     <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&amp;family=Playfair+Display:wght@700&amp;display=swap"
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
         rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
         rel="stylesheet" />
     <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+
     <script>
         tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
                     colors: {
-                        primary: "#f97316", // Warm Orange
-                        charcoal: "#334155", // Charcoal grey for text
+                        primary: "#f97316",
+                        charcoal: "#334155",
                         "background-light": "#ffffff",
                         "background-dark": "#0f172a",
                     },
@@ -34,6 +34,7 @@
             },
         };
     </script>
+
     <style type="text/tailwindcss">
         .glass-nav {
             backdrop-filter: blur(12px);
@@ -41,12 +42,6 @@
         }
         .dark .glass-nav {
             background-color: rgba(15, 23, 42, 0.9);
-        }
-        .logo-cloche {
-            position: relative;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
         }
         .smile-curve {
             border-bottom: 3px solid #f97316;
@@ -61,91 +56,81 @@
 
 <body
     class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100 font-sans transition-colors duration-300">
+
+    <!-- NAVBAR -->
     <nav class="fixed top-0 w-full z-50 glass-nav border-b border-slate-100 dark:border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
+
                 <div class="flex items-center gap-3">
                     <div class="flex flex-col items-center justify-center relative w-10 h-10">
                         <span class="material-symbols-outlined text-[40px] text-primary leading-none">cooking</span>
                         <div class="smile-curve"></div>
                     </div>
                     <span class="text-2xl font-bold tracking-tight text-charcoal dark:text-white font-sans">
-                        Foodie <span class="text-primary">Delight</span>
+                        Pizza <span class="text-primary">Home</span>
                     </span>
                 </div>
+
                 <div class="hidden md:flex items-center space-x-10 font-semibold">
-                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#">Home</a>
-                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                        href="#popular">Popular</a>
-                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                        href="#drinks">Drinks</a>
-                    <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors"
-                        href="#">Promos</a>
+                    <a class="hover:text-primary" href="#">Trang chủ</a>
+                    <a class="hover:text-primary" href="#popular">Phổ biến</a>
+                    <a class="hover:text-primary" href="#drinks">Đồ uống</a>
+                    <a class="hover:text-primary" href="#">Khuyến mãi</a>
+
                     <div class="h-6 w-px bg-slate-200 dark:bg-slate-700 mx-2"></div>
-                    <button
-                        class="p-2 rounded-full bg-slate-50 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border border-slate-200 dark:border-slate-700"
-                        id="theme-toggle">
+
+                    <button class="p-2 rounded-full bg-slate-50 dark:bg-slate-800 border" id="theme-toggle">
                         <span class="material-symbols-outlined text-lg block">dark_mode</span>
                     </button>
-                    <button
-                        class="bg-primary text-white px-7 py-2.5 rounded-full font-bold hover:bg-orange-600 transition-all shadow-lg shadow-orange-200 dark:shadow-none active:scale-95">
-                        Order Now
+
+                    <button class="bg-primary text-white px-7 py-2.5 rounded-full font-bold">
+                        Đặt món ngay
                     </button>
                 </div>
+
                 <div class="md:hidden">
                     <span class="material-symbols-outlined cursor-pointer text-3xl">menu</span>
                 </div>
+
             </div>
         </div>
     </nav>
     <section class="relative pt-28 pb-12 lg:pt-36 lg:pb-24 overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center">
-            <div class="lg:w-1/2 z-10 text-center lg:text-left">
+
+            <div class="lg:w-1/2 text-center lg:text-left">
                 <h1 class="font-display text-5xl lg:text-7xl mb-6 leading-tight">
-                    Satisfy Your <br />
-                    <span class="text-primary italic">Cravings</span> Instantly.
+                    Thoả Mãn <br />
+                    <span class="text-primary italic">Cơn Thèm</span> Ngay Lập Tức.
                 </h1>
+
                 <p class="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-xl">
-                    Discover a world of flavors from artisan seafood pizzas to traditional street-style delicacies,
-                    delivered fresh to your doorstep.
+                    Khám phá thế giới ẩm thực từ pizza hải sản cao cấp đến các món ăn đường phố truyền thống, giao tận
+                    cửa nhà bạn.
                 </p>
                 <div class="relative max-w-md mx-auto lg:mx-0 mb-8">
-                    <span
-                        class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">search</span>
-                    <input
-                        class="w-full pl-12 pr-4 py-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all shadow-lg dark:shadow-slate-900"
-                        placeholder="Search for dishes, cuisines..." type="text" />
+                    <input class="w-full pl-4 pr-4 py-4 rounded-2xl border" placeholder="Tìm món ăn, ẩm thực..." />
                     <button
-                        class="absolute right-2 top-1/2 -translate-y-1/2 bg-primary text-white px-4 py-2 rounded-xl text-sm font-semibold">Search</button>
+                        class="absolute right-2 top-1/2 -translate-y-1/2 bg-primary text-white px-4 py-2 rounded-xl text-sm font-semibold">
+                        Tìm
+                    </button>
                 </div>
-                <div class="flex items-center justify-center lg:justify-start gap-4">
-                    <div class="flex -space-x-3">
-                        <img alt="User"
-                            class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 object-cover"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5DrQoVxDy6YaFOqjg0YTWJq4lJJ4JBkWkKnaZmeeHnubGeoY1gtFWtSMavtu_0Z9pR6fKccwaogSgpqSKAMJVCsEh3Znq3n7eL_omKgvb516M79qS_yeRKwtL4XhRpZPn34jQyaWtsl7MMlL3RDIZxFYZUkoQgL32sbdUHfIAZ-Y9cSyzpYx6wL1BF486Uc6S4MNAjGPPlvdfjqjlKZHR99fvvMTMTMvnub1sQqLhTj4SQ1fsaZfVdJUYYbHmnjCJz8go6hEKYqU" />
-                        <img alt="User"
-                            class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 object-cover"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-yLT_EbdhJ6wnq-_lm0DmHTXf4udIXlpbPR_bm_2exX1U3Z1EGtXtd_6KessrFBzUTSe4tUuzIAbbJHXEN7y7APReZhW4LQEhgRC7uqSTco_XJ2aGbcjYB83_4hoNcj4D8S7D1iJWo46440y9OFcoxNBPIgZcJLvSv3JiSTaibG8Pzsbk5pxa-bsrEEvD69m2oFlgsgfJAdQl-XbLpCVRTZLq4a7KOK7jsxtFPEwD7smwgc0SsJ2VYmhtRpXygRRZlssmkhbx4Bk" />
-                        <img alt="User"
-                            class="w-10 h-10 rounded-full border-2 border-white dark:border-slate-900 object-cover"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOdiyjRHbObWdGf9_QXQU-XxWIuXyBeRtoeNl_c1phv4qmQRxmbDbPQUZF5gszr55F4GK9UhX8Nn3Gg5--AFhZvnGu4ktAkwGvna-PIN-emIULd9PCbcw7VQ7LPWeonVgrCEEMmcqQDx1DJR9soJpQM9L__IFbwR5SRtYy9NS3eOagMiVYgC081FkZRSK6upscB-SnQ7o6nCMCLCMY1ZgDnAVnoGcxXyjoiiouvqcxr13licDGu8mo_8laHan3kaFA_kyjK1Iwx5Y" />
-                    </div>
-                    <p class="text-sm font-medium">10k+ Happy Foodies</p>
-                </div>
+
             </div>
             <div class="lg:w-1/2 mt-12 lg:mt-0 relative">
                 <div class="relative z-10 animate-float">
                     <img alt="Signature Seafood Pizza"
                         class="rounded-[40px] shadow-2xl border-8 border-white dark:border-slate-800 transform rotate-2 hover:rotate-0 transition-transform duration-500"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDISW-lZ9YrCJoEINHYKd93MAvOe3zl6sKEsdEi497LWWlHPFkiPKOQnfadpFHxK-urlb6f9b7Lola9HUVvtZS3SXs2ibUnLYWd3ulejDnGFz8ES-i07tv4e1HPeGbxwebFVsu1yz51P_ShYwCV9Nw9a1yG9Kro89aMUGlVnqxOQ8JOGgW-tg_8BCh-rFOZbG03LBKaTT79YbaA1zjNFfwtJ5KDJIvi1sY5z_bZCorlzj0MdOmiAWBrpXs6MXADNHfM5zUEe03LTQ" />
+                        src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793879/food/z7524152580274_56db9efb7cdf87c494b463d94001240c_jozmgu.jpg" />
                     <div
                         class="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 flex items-center gap-3">
                         <div class="bg-primary/10 p-2 rounded-lg">
                             <span class="material-symbols-outlined text-primary">local_fire_department</span>
                         </div>
                         <div>
-                            <p class="font-bold">Hot &amp; Fresh</p>
-                            <p class="text-xs text-slate-500">Fast Delivery</p>
+                            <p class="font-bold">Nóng & Ngon</p>
+                            <p class="text-xs text-slate-500">Giao hàng nhanh</p>
                         </div>
                     </div>
                 </div>
@@ -157,11 +142,11 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-end mb-12">
                 <div>
-                    <span class="text-primary font-bold tracking-widest uppercase text-sm">Recommendations</span>
-                    <h2 class="text-4xl font-display font-bold mt-2">Popular This Week</h2>
+                    <span class="text-primary font-bold tracking-widest uppercase text-sm">Khuyến nghị</span>
+                    <h2 class="text-4xl font-display font-bold mt-2">Phổ biến trong tuần này</h2>
                 </div>
                 <button class="text-primary font-semibold flex items-center gap-1 hover:gap-2 transition-all">
-                    View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    Xem tất cả <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </button>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -169,8 +154,8 @@
                     class="group bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
                     <div class="relative h-64 overflow-hidden">
                         <img alt="Vietnamese Rice Paper Salad"
-                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVNPGxwCiouxI3L36m3XC-k5ZPlQblOSBqJrV7JDolBRoJwSJF5y05EaA8tls5A1rNYDnHd5slKO5O43YJb1VqmKjYMGkXIcCTkcxxU2nO-_lELcBnNUExMHCGvfq3b7gg8MgWXuL7X7hLWADXHXDEjNaYudQ-Tyk_B7Bkxco_HcgUWJ7_ADjNAPyi1NjAWsCgrKlp-e-6R_dEOubeimQ3fcNutGNgwyumuQzQjP3RU4lugvdzeZ7Rl94I2ey-Iy7Z7EWKFQ2bGng" />
+                            class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
+                            src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793881/food/z7524152564965_ad8200567a28ab4f697cead1169092fd_agzpo8.jpg" />
                         <div
                             class="absolute top-4 right-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur p-2 rounded-full shadow">
                             <span class="material-symbols-outlined text-red-500">favorite</span>
@@ -178,18 +163,17 @@
                     </div>
                     <div class="p-6">
                         <div class="flex justify-between items-center mb-2">
-                            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Street
-                                Food</span>
+                            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Đồ ăn</span>
                             <div class="flex items-center text-yellow-500">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="text-sm font-bold text-slate-700 dark:text-slate-300 ml-1">4.8</span>
                             </div>
                         </div>
-                        <h3 class="text-xl font-bold mb-2">Special Rice Paper Salad</h3>
-                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Authentic Vietnamese
-                            Bánh Tráng Trộn with quail eggs, green mango, and spicy dried beef.</p>
+                        <h3 class="text-xl font-bold mb-2">Bánh Tráng Trộn Đặc Biệt</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Bánh tráng trộn chuẩn vị
+                            Việt với trứng cút, xoài xanh, bò khô cay nhẹ và các loại topping đậm đà.</p>
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl font-bold text-primary">$8.50</span>
+                            <span class="text-2xl font-bold text-primary">50,000 VNĐ</span>
                             <button
                                 class="bg-slate-100 dark:bg-slate-700 p-2 rounded-xl hover:bg-primary hover:text-white transition-colors">
                                 <span class="material-symbols-outlined">shopping_cart</span>
@@ -201,8 +185,8 @@
                     class="group bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
                     <div class="relative h-64 overflow-hidden">
                         <img alt="Signature Bento Box"
-                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC17854JGUbyAfl-JXgx60P5QHNIaXS312-7_DF5sjWzrlOt5mTkfG-XzoXr2nod7bCJp3O7sFEzS3HH0JvqaM05P6bc49RjozioY-88oMHNA0QhFib-Jx6AarPDyDz4KzANeq9e-mx8YpqSKzCReflNzLSOP3q4CN-OiCIqszIjmX4DKd7-vdytnbcrtTPvwQwC-H9-7eN34UFpMj6hXnEKKAwbN5wkVX0r4XKo6398K9rELfBFjC_jqMgb-BwdUrbAItVBKIi_XQ" />
+                            class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
+                            src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793883/food/z7524152583809_13aab5ef0a87e742a51b9d08c5b92c76_cemdb5.jpg" />
                         <div
                             class="absolute top-4 right-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur p-2 rounded-full shadow">
                             <span class="material-symbols-outlined text-red-500">favorite</span>
@@ -210,18 +194,18 @@
                     </div>
                     <div class="p-6">
                         <div class="flex justify-between items-center mb-2">
-                            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Premium
-                                Box</span>
+                            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Đồ ăn</span>
                             <div class="flex items-center text-yellow-500">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="text-sm font-bold text-slate-700 dark:text-slate-300 ml-1">4.9</span>
                             </div>
                         </div>
-                        <h3 class="text-xl font-bold mb-2">Deluxe Spring Roll Bento</h3>
-                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">A complete meal with
-                            fresh spring rolls, crunchy toppings, and our signature dipping sauce.</p>
+                        <h3 class="text-xl font-bold mb-2">Hộp Gỏi Cuốn Đặc Biệt</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Hộp đầy đủ với gỏi
+                            cuốn
+                            tươi, trứng lòng đào, đồ ăn kèm và nước chấm đặc trưng.</p>
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl font-bold text-primary">$15.99</span>
+                            <span class="text-2xl font-bold text-primary">50,000 VNĐ</span>
                             <button
                                 class="bg-slate-100 dark:bg-slate-700 p-2 rounded-xl hover:bg-primary hover:text-white transition-colors">
                                 <span class="material-symbols-outlined">shopping_cart</span>
@@ -233,8 +217,8 @@
                     class="group bg-white dark:bg-slate-800 rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-slate-100 dark:border-slate-700">
                     <div class="relative h-64 overflow-hidden">
                         <img alt="Seafood Pizza"
-                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6sTdL_wp6WQ_ff0tOvlhzrce5fzOJZ3Lr9MKOZLrAniM-M9vcXXaDtWi9RG-bO0QUuPrdr7B0wjvoajAVYPbIwkmmL9uOwXpN6gTkzNYTVLwZCeEaAnah5Fp18XE5iHLUVE_RZHJhd8h9J8jnOCNUGzIfsxwfK9SOu_2bhrgC_dVNR7hG-8tfIBPshMq47aYDDXZE8Q8gJ_ewB_IFkCSSzkt3u4s-4p2VC6ljgOZa4h3yEjTO7eERBUkMoqYzd-_Nx-GDdv_PYbg" />
+                            class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500"
+                            src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793879/food/z7524152580274_56db9efb7cdf87c494b463d94001240c_jozmgu.jpg" />
                         <div
                             class="absolute top-4 right-4 bg-white/90 dark:bg-slate-800/90 backdrop-blur p-2 rounded-full shadow">
                             <span class="material-symbols-outlined text-red-500">favorite</span>
@@ -242,18 +226,17 @@
                     </div>
                     <div class="p-6">
                         <div class="flex justify-between items-center mb-2">
-                            <span
-                                class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Bestseller</span>
+                            <span class="text-xs font-bold text-primary px-2 py-1 bg-primary/10 rounded-md">Đồ ăn</span>
                             <div class="flex items-center text-yellow-500">
                                 <span class="material-symbols-outlined text-sm">star</span>
                                 <span class="text-sm font-bold text-slate-700 dark:text-slate-300 ml-1">5.0</span>
                             </div>
                         </div>
-                        <h3 class="text-xl font-bold mb-2">Ocean's Feast Pizza</h3>
-                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Loaded with fresh
-                            shrimp, crabmeat, and seasonal mushrooms on a crispy hand-tossed crust.</p>
+                        <h3 class="text-xl font-bold mb-2">Pizza Hải Sản Tổng Hợp</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 line-clamp-2">Pizza hải sản với tôm,
+                            thanh cua, nấm và bắp ngọt trên nền đế giòn phủ phô mai béo ngậy.</p>
                         <div class="flex items-center justify-between">
-                            <span class="text-2xl font-bold text-primary">$21.00</span>
+                            <span class="text-2xl font-bold text-primary">50,000 VNĐ</span>
                             <button
                                 class="bg-slate-100 dark:bg-slate-700 p-2 rounded-xl hover:bg-primary hover:text-white transition-colors">
                                 <span class="material-symbols-outlined">shopping_cart</span>
@@ -270,28 +253,29 @@
                 class="bg-primary/5 dark:bg-primary/10 rounded-[3rem] p-8 lg:p-16 flex flex-col lg:flex-row items-center gap-12 overflow-hidden relative">
                 <div class="lg:w-1/2 relative z-10">
                     <span
-                        class="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">New
-                        Arrivals</span>
+                        class="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">Món
+                        mới</span>
                     <h2 class="text-4xl lg:text-5xl font-display font-bold mt-6 mb-8 leading-tight">
-                        Quench Your Thirst With Our <span class="text-primary italic">Signature Brews</span>
+                        Giải khát với các loại <span class="text-primary italic">trà sữa!</span>
                     </h2>
                     <p class="text-lg text-slate-600 dark:text-slate-400 mb-10">
-                        Try our trending Milk Tea with handmade Grass Jelly. A perfectly balanced creamy texture with
-                        cooling herbal notes.
+                        Hãy thử món trà sữa đang thịnh hành của chúng tôi với thạch sương sáo thủ công. Kết cấu kem béo
+                        ngậy cân bằng hoàn hảo với
+                        hương vị thảo mộc mát lạnh.
                     </p>
                     <div class="flex flex-wrap gap-4">
                         <div class="flex items-center gap-2 bg-white dark:bg-slate-800 px-4 py-2 rounded-2xl shadow-sm">
                             <span class="material-symbols-outlined text-primary">eco</span>
-                            <span class="text-sm font-medium">100% Organic Tea</span>
+                            <span class="text-sm font-medium">100% Trà hữu cơ</span>
                         </div>
                         <div class="flex items-center gap-2 bg-white dark:bg-slate-800 px-4 py-2 rounded-2xl shadow-sm">
                             <span class="material-symbols-outlined text-primary">ac_unit</span>
-                            <span class="text-sm font-medium">Perfectly Chilled</span>
+                            <span class="text-sm font-medium">Được ướp lạnh hoàn hảo</span>
                         </div>
                     </div>
                     <button
                         class="mt-12 bg-primary text-white px-10 py-4 rounded-full font-bold shadow-lg hover:shadow-primary/40 transition-all hover:-translate-y-1">
-                        Explore Drink Menu
+                        Khám phá thực đơn đồ uống
                     </button>
                 </div>
                 <div class="lg:w-1/2 relative group">
@@ -300,37 +284,7 @@
                     </div>
                     <img alt="Creamy Milk Tea with Grass Jelly"
                         class="relative z-10 w-full max-w-sm mx-auto drop-shadow-2xl animate-float"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuACMzXDx2kh8VuUEErFZjGEILWh_XIctFXSiKDbWa3OXGaT_YneqH5o5CBo4t2Se4e3nZ2iZfmCchZShw0N7MyQneKTVuP76zpjVttVXhfoD4P4knCP-GIphxco2-itDYi-PTOHhTrXvjxq61JIajaQCUiP8UgiQncdH6vhm90WkIcSrAfjffQpOdfy0aIt7hFMvEullDfJmNEDW6yoIBiSG-uZzzkaSww8RZAQ27RS8kd7LA0dCS-Gywn0ZN819oZjIi3DHqSKyU0" />
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-20 bg-slate-50 dark:bg-slate-900/50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-                <div class="text-center p-8">
-                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
-                        <span class="material-symbols-outlined text-3xl text-primary">bolt</span>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3">30 Mins Delivery</h3>
-                    <p class="text-slate-500 dark:text-slate-400">If it takes longer than 30 minutes, it's on us. Speed
-                        is our second name.</p>
-                </div>
-                <div class="text-center p-8">
-                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
-                        <span class="material-symbols-outlined text-3xl text-primary">star</span>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3">Top Quality Chefs</h3>
-                    <p class="text-slate-500 dark:text-slate-400">Our food is prepared by world-class chefs who value
-                        hygiene and taste above all.</p>
-                </div>
-                <div class="text-center p-8">
-                    <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
-                        <span class="material-symbols-outlined text-3xl text-primary">account_balance_wallet</span>
-                    </div>
-                    <h3 class="text-xl font-bold mb-3">Best Price Guaranteed</h3>
-                    <p class="text-slate-500 dark:text-slate-400">Premium food shouldn't break the bank. We offer the
-                        best value in town.</p>
+                        src="https://res.cloudinary.com/dksr7si4o/image/upload/v1770793881/food/z7524152580275_59931e64c7d63debc63c5ccf090f6651_cnazmf.jpg" />
                 </div>
             </div>
         </div>
@@ -346,11 +300,12 @@
                                 class="border-bottom-[2px] border-primary rounded-b-full w-4 h-1 absolute bottom-[2px]">
                             </div>
                         </div>
-                        <span class="text-xl font-bold text-charcoal dark:text-white font-sans">Foodie <span
-                                class="text-primary">Delight</span></span>
+                        <span class="text-xl font-bold text-charcoal dark:text-white font-sans">
+                            Foodie <span class="text-primary">Delight</span>
+                        </span>
                     </div>
                     <p class="text-slate-500 dark:text-slate-400 mb-6">
-                        Crafting delicious experiences and delivering them with love to your doorstep.
+                        Mang đến những trải nghiệm ẩm thực tuyệt vời và giao tận nơi bằng tất cả sự tận tâm.
                     </p>
                     <div class="flex gap-4">
                         <a class="w-10 h-10 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all"
@@ -367,41 +322,50 @@
                         </a>
                     </div>
                 </div>
+
                 <div>
-                    <h4 class="font-bold text-lg mb-6">Company</h4>
+                    <h4 class="font-bold text-lg mb-6">Công ty</h4>
                     <ul class="space-y-4 text-slate-500 dark:text-slate-400">
-                        <li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
-                        <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Về chúng tôi</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Tuyển dụng</a></li>
                         <li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
-                        <li><a class="hover:text-primary transition-colors" href="#">Press</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Báo chí</a></li>
                     </ul>
                 </div>
+
                 <div>
-                    <h4 class="font-bold text-lg mb-6">Support</h4>
+                    <h4 class="font-bold text-lg mb-6">Hỗ trợ</h4>
                     <ul class="space-y-4 text-slate-500 dark:text-slate-400">
-                        <li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li>
-                        <li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
-                        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
-                        <li><a class="hover:text-primary transition-colors" href="#">Cookie Policy</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Trung tâm trợ giúp</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Điều khoản dịch vụ</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Chính sách bảo mật</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Chính sách cookie</a></li>
                     </ul>
                 </div>
+
                 <div>
-                    <h4 class="font-bold text-lg mb-6">Newsletter</h4>
-                    <p class="text-slate-500 dark:text-slate-400 mb-4">Get the latest offers and menu updates.</p>
+                    <h4 class="font-bold text-lg mb-6">Bản tin</h4>
+                    <p class="text-slate-500 dark:text-slate-400 mb-4">
+                        Nhận ưu đãi mới nhất và cập nhật thực đơn.
+                    </p>
                     <div class="relative">
                         <input
                             class="w-full px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 border-transparent focus:ring-2 focus:ring-primary outline-none"
-                            placeholder="Your email" type="email" />
-                        <button class="absolute right-2 top-1/2 -translate-y-1/2 text-primary font-bold">Join</button>
+                            placeholder="Email của bạn" type="email" />
+                        <button class="absolute right-2 top-1/2 -translate-y-1/2 text-primary font-bold">
+                            Đăng ký
+                        </button>
                     </div>
                 </div>
             </div>
+
             <div
                 class="border-t border-slate-100 dark:border-slate-800 pt-8 text-center text-slate-500 dark:text-slate-400 text-sm">
-                <p>© 2024 Foodie Delight. All rights reserved.</p>
+                <p>© 2026 Pizzz Home. Bảo lưu mọi quyền.</p>
             </div>
         </div>
     </footer>
+
     <script>
         // Dark Mode Toggle Logic
         const themeToggleBtn = document.getElementById('theme-toggle');
